@@ -1,5 +1,9 @@
 # Snake with Q-learning
 
+**Status — Core features complete**
+
+The playable game, training menu, evaluation tools and replay mode are implemented. A short verification run trained a Q-table for 20 episodes, saved it, and evaluated it across 10 games.
+
 Play Snake with the arrow keys, then watch an agent learn to reach food while avoiding walls and its own tail. You can train the agent without drawing each game and replay a saved model in a Turtle window.
 
 ## Play or train
